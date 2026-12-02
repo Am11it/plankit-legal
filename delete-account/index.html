@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Your PlanKit Account</title>
+<meta name="description" content="How to delete your PlanKit account and data, by Starnaut Labs — in the app or by email, what is deleted, and what is kept.">
+<style>
+  /* Same tokens as privacy/ and terms/, system fonts only for the same reason:
+     a privacy page should not send visitors' IP addresses to a font CDN. */
+  :root {
+    --bg: #ffffff; --fg: #16161d; --muted: #5b5b6b; --line: #e6e6ee;
+    --accent: #6C5CE7; --surface: #f7f7fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0f14; --fg: #ececf3; --muted: #a0a0b2; --line: #26262f;
+            --accent: #a99ff7; --surface: #16161d; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 16px 96px; }
+  .brand { font-size: 13px; font-weight: 600; letter-spacing: .06em;
+           text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+  h1 { font-size: 36px; line-height: 1.12; letter-spacing: -0.03em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  h2 { font-size: 22px; line-height: 1.25; letter-spacing: -0.015em;
+       margin: 48px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); }
+  ul, ol { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .box { background: var(--surface); border: 1px solid var(--line);
+         border-radius: 14px; padding: 20px 24px; margin: 20px 0; }
+  .box p { margin: 0; }
+  .cta { display: inline-block; margin-top: 12px; padding: 12px 20px; border-radius: 12px;
+         background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+  @media (prefers-color-scheme: dark) { .cta { color: #0f0f14; } }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0;
+           border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; }
+  footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">PlanKit</p>
+  <h1>Delete your account</h1>
+  <p class="meta">PlanKit by Starnaut Labs · Last updated: 3 December 2026</p>
+
+  <p>You can delete your PlanKit account and the data stored with it at any time. There are two ways to do it.
+  Both delete the same things.</p>
+
+  <div class="box">
+    <p><strong>Before you start:</strong> deleting your account does <strong>not</strong> cancel a PlanKit Pro
+    subscription. Cancel it first in
+    <a href="https://play.google.com/store/account/subscriptions">Google Play → Subscriptions</a>,
+    or you will keep being charged.</p>
+  </div>
+
+  <h2>Option 1 — In the app (immediate)</h2>
+  <ol>
+    <li>Open PlanKit and go to <strong>Settings</strong>.</li>
+    <li>Under <strong>Account</strong>, tap <strong>Delete account</strong>.</li>
+    <li>Read the confirmation and tap <strong>Delete</strong>.</li>
+  </ol>
+  <p>Your account and cloud data are deleted straight away, and you are signed out.</p>
+
+  <h2>Option 2 — By email (no app needed)</h2>
+  <p>If you no longer have the app installed, email us from the Google account you used to sign in to PlanKit:</p>
+  <a class="cta" href="mailto:starnautlabs.support@gmail.com?subject=Delete%20my%20PlanKit%20account&amp;body=Please%20delete%20my%20PlanKit%20account%20and%20all%20associated%20data.">Email a deletion request</a>
+  <p>Use the subject <strong>"Delete my PlanKit account"</strong> and send it to
+  <a href="mailto:starnautlabs.support@gmail.com">starnautlabs.support@gmail.com</a>. To protect you, we may ask
+  you to confirm the request. We delete the account <strong>within 30 days</strong> and email you when it is done.</p>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your PlanKit account and sign-in (your Google email address, name and account ID)</li>
+    <li>Everything synced to the cloud: tasks, subtasks, lists, tags, notes, habits and check-ins, schedule entries,
+    focus sessions, reminders and saved reminder places</li>
+    <li>Attachments and images you uploaded</li>
+    <li>Your registered devices and sync history</li>
+  </ul>
+
+  <h2>What is kept, and for how long</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>How long</th></tr>
+    <tr><td>Purchase and subscription records (with no name or email)</td><td>Tax and accounting law</td><td>As long as the law requires</td></tr>
+    <tr><td>Logs (app, sync, reminder delivery, sign-in, security), with the link to your account removed</td><td>Security and fixing bugs</td><td>30 days to 2 years depending on the log, as listed in <a href="../privacy/#retention">Privacy Policy §9</a></td></tr>
+    <tr><td>A record that the deletion happened</td><td>To prove we handled your request</td><td>As long as needed for that purpose</td></tr>
+    <tr><td>Encrypted backups</td><td>Disaster recovery</td><td>Until overwritten in the normal backup cycle</td></tr>
+  </table>
+  <p>Planner data that is stored only on your phone is not on our servers, so we cannot delete it. Remove it by
+  clearing PlanKit's data in your phone's settings, or by uninstalling the app.</p>
+
+  <p>Want to remove only some data, not your whole account? Delete those items in the app and they are removed
+  from the cloud on the next sync, or email us and tell us what you want deleted.</p>
+
+  <footer>© 2026 Starnaut Labs · <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Service</a></footer>
+</main>
+</body>
+</html>
